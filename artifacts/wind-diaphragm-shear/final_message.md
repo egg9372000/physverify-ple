@@ -1,0 +1,1 @@
+I'll create a simpler version of the deliverables script now to complete the task:

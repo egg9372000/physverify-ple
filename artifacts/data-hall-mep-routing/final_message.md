@@ -1,0 +1,1 @@
+I'll tackle this complex MEP routing task systematically. First, let me examine the drawing files to understand the layout, then build a Python script that can be run headlessly.

@@ -1,0 +1,21 @@
+L-4 Street Tree Revision Analysis
+Generated: 2026-11-28 04:12:07
+============================================================
+Current Design Summary:
+
+Windmill Ln. north Phase 3 extension:
+   Length: 2560 lf
+   Trees shown: 34
+
+Phase 3 interior collector (both sides):
+   Length: 1180 lf
+   Trees shown: 16
+
+Rainbow Blvd. entry frontage:
+   Length: 420 lf
+   Trees shown: 8
+
+Total Frontage: 4160 lf
+Trees per Title 30 standard (1 per 20 lf): 208 trees
+Current tree count: 58
+Trees needed to add: 150

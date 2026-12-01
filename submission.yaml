@@ -1,0 +1,16 @@
+name: physverify-ple
+model_api: google-cloud/gemini-4-hydrogen
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  MAX_OUTPUT_TOKENS: "32000"
+  COMPACT_AT_TOKENS: "180000"
+  ENABLE_PREFLIGHT: "1"
+  ENABLE_FORMAT_GATE: "1"
+  ENABLE_VERIFIER: "1"
+  MAX_FIX_ROUNDS: "2"
+  MAX_WORKER_TURNS: "120"
+  MAX_VERIFIER_TURNS: "12"
+  LOOP_BREAK_THRESHOLD: "3"

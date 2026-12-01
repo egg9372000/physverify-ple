@@ -1,0 +1,1 @@
+I need to read all the project documents systematically. Let me create a comprehensive Python ingestion script to extract all governing parameters from the documents. I'll start by writing the script and running it.

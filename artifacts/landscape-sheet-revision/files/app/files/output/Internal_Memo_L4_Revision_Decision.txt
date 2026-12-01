@@ -1,0 +1,98 @@
+================================================================================
+INTERNAL MEMO - L-4 Street Tree Revision Status
+Date: 10/31/2026
+To: Max Braddock, Priya Sarwal
+From: Garrett, Sundial Engineering & Survey
+Subject: L-4 Revision Commitment Decision for 11/30 Resubmittal
+
+================================================================================
+DEADLINE ANALYSIS
+================================================================================
+
+Resubmittal Target: 11/30/2026 to Clark County Public Works
+Internal Completion Target: 11/22/2026 (allows 7 days for QC, principal review, transmittal)
+
+L-4 Item Status: OPEN
+Comment L-4 Text: "Street frontage planting revised to 1 tree per 20 lf. Comment cites 
+4,160 lf frontage, 208 required against 58 shown. Revised planting plan and revised annual 
+irrigation demand due with resubmittal."
+
+================================================================================
+WHAT MUST HAPPEN FIRST (Prerequisites for 11/30 Commitment)
+================================================================================
+
+1. CALLAWAY CLIENT RESPONSE (CRITICAL PATH)
+   -----------------------------------------
+   Item #3 in Outstanding Items: Client direction on Parcel A park amenities
+   Target Date: 11/07/2026
+   
+   ACTION: Request response by 11/05 to allow buffer before L-2/L-3 finalization.
+   
+   RISK: If client does not respond by 11/05, we cannot include full revised set on 11/30.
+
+2. BEA CORTLAND (LA) WORKLOAD CONFIRMATION
+   ----------------------------------------
+   Bea must confirm availability to:
+   - Revise L-4 layout with 208 tree count
+   - Update plant schedule and quantities
+   - Recalculate irrigation demand worksheet
+   - Reconcile compliance note wording
+   
+   ACTION: Schedule kickoff call today or tomorrow.
+
+3. IRRIGATION WORKSHEET RECALCULATION
+   -----------------------------------
+   Impact of adding 150 trees:
+   - Additional drip emitter quantity takeoff required
+   - LVVWD capacity confirmation letters may need review (Item U-2)
+   - Engineer's estimate bond basis check ($5,357,000)
+   
+   ACTION: Task to Irrigation/Dry Utility lead for parallel work.
+
+4. COMPLIANCE NOTE REVISION (with Callaway counsel)
+   ------------------------------------------------
+   Item #4 in Outstanding Items, target 11/13
+   
+   ACTION: Schedule with Vogel & Marsh LLP for note review.
+
+5. UTILITY COORDINATION CHECK
+   ---------------------------
+   NEW TREE LOCATIONS must be verified against:
+   - Dry utility joint-trench corridor (north boundary)
+   - Utility easements on all frontages
+   - Drainage swales on C-8/C-9
+   
+   ACTION: Task to Dry Utility lead before layout finalization.
+
+================================================================================
+COMMITMENT DECISION MATRIX
+================================================================================
+
+Scenario                            | Can Commit to 11/30? | Actions Required
+-------------------------------------|----------------------|------------------
+Client responds by 11/05            | YES                  | Proceed with full package
+                                    |                      |
+Client does not respond until after | NO (partial)         | Submit L-4 only  |
+   11/07                             |                      | Note on transmittal:
+                                    |                      | Item #3 pending,
+                                    |                      | request acceptance under
+                                    |                      | current park condition.
+                                    |                      | Commit to complete L-2/L-3
+                                    |                      | by 12/31 compliance date.
+
+================================================================================
+RECOMMENDATION
+================================================================================
+
+Commit to the 11/30 date subject to Callaway's response on Item #3. 
+This memo requests:
+
+1. Written confirmation from Callaway that park amenities direction will be provided 
+   before or by 11/07/2026.
+
+2. Authorization to proceed with L-4 revision design immediately.
+
+3. Authorization to use alternate transmittal path if client response is delayed (submit
+   L-4 revisions only with explanatory note).
+
+================================================================================

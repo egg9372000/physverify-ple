@@ -1,0 +1,1 @@
+I'll start by reading all the project documents systematically. Let me create an ingestion script that extracts governing parameters from all input files.

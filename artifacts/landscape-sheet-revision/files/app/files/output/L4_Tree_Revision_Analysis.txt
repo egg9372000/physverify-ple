@@ -1,0 +1,52 @@
+================================================================================
+L-4 STREET TREE REVISION ANALYSIS FOR DSR PHASE 3 RESUBMITTAL
+Prepared: October 31, 2026
+Author: Garrett - Sundial Engineering & Survey
+To: Callaway Land Partners
+For Review by: Yeoman (Clark County Public Works Development Review)
+================================================================================
+
+EXECUTIVE SUMMARY
+-----------------
+Item L-4 in the DSR_Ph3_Resubmittal_Tracker.xlsx is STATUS: Open with a comment
+citing 4,160 lf of street frontage requiring 208 trees (per Title 30 Sec. 
+30.64.030(j) standard of 1 tree per 20 lf), but only 58 trees currently shown.
+
+The revision requires adding approximately 150 trees across all Phase 3 street
+frontages, with concomitant revision to irrigation demand worksheet and compliance
+notes.
+
+COMMITMENT ASSESSMENT FOR 11/30/2026 RESUBMITTAL DATE:
+--------------------------------------------------------
+WE CANNOT FULLY COMMIT TO 11/30 YET due to pending client direction on park 
+amenities (Outstanding Item #3). However, the L-4 tree revision design work can
+begin immediately.
+
+CRITICAL PATH ANALYSIS:
+-----------------------
+1. Tree revision design (Bea Cortland) - CAN BEGIN NOW
+   → Revised layout on all streetscape sections (A, B, C on L-2)
+   → New tree locations must avoid utility easements and drainage swales
+   
+2. Irrigation worksheet recalculation (BEA) - CAN BEGIN IMMEDIATELY
+   → Update emitter quantities for 150 additional trees
+   → Reconcile with LVVWD capacity confirmations (currently under review per Item U-2)
+   
+3. Client direction on park amenities (CALLAWAY ACTION REQUIRED)
+   → Target: 11/07/2026
+   → Without this, L-2 and L-3 park plan revisions cannot be completed
+   
+4. Compliance note revision (BEA + CALLAWAY COUNSEL)
+   → Target: 11/13/2026  
+   → Requires Vogel & Marsh LLP review of turf classification language
+
+RECOMMENDATION:
+---------------
+Commit to 11/30 submission IF:
+• Callaway responds to park amenities inquiry by 11/05 (48-hour early buffer)
+• Bea Cortland completes revised L-1 through L-4 sheets by 11/18
+
+If client response delayed beyond 11/07, submit L-4 revisions with transmittal 
+note requesting County acceptance of current park condition.
+
+================================================================================
